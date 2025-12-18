@@ -1,4 +1,4 @@
-<h1 align="center">hey there,I'm Samith Jose</h1>
+<h1 align="center">yo yo yo Samith here!</h1>
 <h3 align="center">A passionate developer from India</h3>
 
 - 📫 How to reach me **samithsamith2006@gmail.com**
